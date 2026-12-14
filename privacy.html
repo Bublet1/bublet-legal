@@ -5,58 +5,149 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>Bublet Privacy Policy</title>
 <style>
-body{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;color:#191b24;background:#faf8ff;line-height:1.55}
-h1,h2{color:#412ddd} a{color:#5b4df5}
+body{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;color:#191b24;background:#faf8ff;line-height:1.6}
+h1,h2,h3{color:#412ddd} a{color:#5b4df5} ul{padding-left:1.2em} li{margin:0.35em 0} .path{font-weight:600}
 </style>
 </head>
 <body>
 <h1>Privacy Policy</h1>
 <p>Last updated: December 14, 2026</p>
-<p>This Privacy Policy explains how Bublet handles information when you use the iPhone and iPad app. Bublet is a local field notebook for soap-bubble size grading and burst timing. Please read how each screen stores information and where that information stays.</p>
-<p>Bublet does not require a cloud account. It does not run its own server for observation records. It does not show ads and does not use advertising identifiers for tracking.</p>
+<p>This Privacy Policy explains how the Bublet iPhone and iPad app (“Bublet”, “we”, “us”) handles information. Bublet is a local field notebook for soap-bubble size grading, observation windows, and burst timing. It does not require a Bublet cloud account, does not run a Bublet server for your observation records, does not show ads, and does not use App Tracking Transparency or the advertising identifier for tracking.</p>
+<p>Unless you export a package yourself or contact support by email, observation content stays in the app sandbox on your device.</p>
 
-<h2>1. Who this policy covers</h2>
-<p>This policy covers the Bublet iOS app, including the first guide screens, the Bubbles, Trials, Bursts, and Settings tabs, the Coin Store, and the legal pages opened from the app. It also covers the public pages that the app loads for Privacy Policy, Terms of Service, and Support.</p>
+<h2>1. Who and what this policy covers</h2>
+<p>This policy covers:</p>
+<ul>
+<li>The Bublet iOS app (guide screens, Bubbles, Trials, Bursts, Settings, Coin Store, Inbox, and in-app legal pages).</li>
+<li>The public legal pages opened inside Bublet with an in-app web view: Privacy Policy, Terms of Use, and Support at <a href="https://bublet1.github.io/bublet-legal/privacy.html">https://bublet1.github.io/bublet-legal/privacy.html</a>, <a href="https://bublet1.github.io/bublet-legal/terms.html">https://bublet1.github.io/bublet-legal/terms.html</a>, and <a href="https://bublet1.github.io/bublet-legal/support.html">https://bublet1.github.io/bublet-legal/support.html</a>.</li>
+</ul>
+<p>It does not cover websites, share destinations, mail apps, or cloud backups you choose outside Bublet.</p>
 
 <h2>2. Information kept on this device</h2>
-<p>Bublet keeps the following information in the app on this device:</p>
+<p>Bublet stores the following categories locally (app preferences and/or files in the app sandbox):</p>
 <ul>
-<li>Whether the guide has been completed.</li>
-<li>Coin balance, including the starting balance and coins added after a confirmed purchase.</li>
-<li>Haptic feedback, auto-save drafts, and millimeter grid preferences.</li>
-<li>Whether the notification prompt has already been shown.</li>
-<li>Scale versions, observation windows, per-bubble size records, burst or left-view endings, likes, bookmarks, and local comments.</li>
-<li>Photos you capture or choose while they are attached to a record or to a support draft.</li>
-<li>Dictated text produced when you ask Bublet to transcribe a short note.</li>
-<li>Purchase transaction identifiers used only to credit a pack once.</li>
+<li>Guide completion flag and whether the one-time notification permission prompt has already been shown.</li>
+<li>Display name preference used in the notebook (default label such as Observer).</li>
+<li>Coin balance, starting balance, and purchase transaction identifiers used only so a pack is credited once.</li>
+<li>Settings toggles: haptic feedback, auto-save drafts, millimeter grid preference.</li>
+<li>Scale versions, selected scale, calibration notes/photo references, observation windows, per-bubble size rows, burst or left-view endings, likes, bookmarks, and local comments.</li>
+<li>Photos you capture or choose when attached to calibration, trials, burst frames, or support drafts.</li>
+<li>Dictated text produced when you start on-device speech dictation into a note field.</li>
+<li>Burst timer state for the current session, optional Insight Pack unlock flag, and optional frame preview path.</li>
+<li>Archived window list used by Settings search.</li>
 </ul>
-<p>Preferences and flags are stored in local app preferences. Records and media files are stored in the app sandbox on this device. Uninstalling the app, clearing local data, or losing the device can remove records that were not exported.</p>
+<p>Uninstalling Bublet, using Clear Local Data, losing the device, or OS data wipe can remove records that were not exported.</p>
 
-<h2>3. Guide screen path</h2>
-<p>When the guide is not yet completed, Bublet opens the welcome screens first. You continue with a single Continue action. Terms of Use and Privacy Policy open inside the app with an in-app web view. This is not a cloud login. No password is collected.</p>
+<h2>3. Complete feature paths (how each screen uses data)</h2>
 
-<h2>4. Notification prompt</h2>
-<p>After the guide, when the main tabs first appear, Bublet asks iOS for notification permission once. Bublet does not schedule notifications and does not send reminders. Bublet does not use App Tracking Transparency and does not use the advertising identifier for tracking. You can allow or deny the notification prompt. The choice stays with iOS Settings. Either choice leaves the core notebook available.</p>
+<h3>3.1 Guide screens (first launch / after Log Out)</h3>
+<p class="path">Path: App launch → guide pager → Continue → main tabs.</p>
+<ul>
+<li>If the guide is not marked complete, Bublet shows welcome pages (Watch every film / Grade each bubble / Keep burst timing honest).</li>
+<li>You advance only with Continue. There is no guest name form and no cloud login.</li>
+<li>Terms of Use and Privacy Policy buttons open the matching URL in an in-app WKWebView. Those page loads request the public HTML pages; they do not upload your observation notes.</li>
+<li>When you finish the last Continue, Bublet marks the guide complete on device and opens the main tab host.</li>
+</ul>
 
-<h2>5. Camera, photos, microphone, and speech</h2>
-<p>Camera access is requested only when you tap Take Photo or Attach Photo. Photo Library access is requested only when you tap Choose Photos. Microphone and speech recognition are requested only when you tap Dictate Note or Dictate Feedback. If you decline, you can keep typing and saving text. Bublet does not scan the photo library in the background.</p>
+<h3>3.2 Main tabs and notification prompt</h3>
+<p class="path">Path: Main tab host appears → optional one-time notification permission → Bubbles / Trials / Bursts / Settings.</p>
+<ul>
+<li>Custom tabs switch among Bubbles, Trials, Bursts, and Settings without sending tab choices to a Bublet server.</li>
+<li>The first time the main tabs appear after the guide, Bublet may call iOS once for notification permission (alert/sound/badge). Bublet does not schedule local notifications and does not send remote reminders in the current build.</li>
+<li>Allow or deny stays with iOS Settings. Either choice leaves the notebook available.</li>
+<li>Header coin balance and bell/inbox actions read local state only.</li>
+</ul>
 
-<h2>6. Purchases</h2>
-<p>The Coin Store offers consumable coin packs through Apple StoreKit. Apple processes payment. Bublet stores the resulting coin balance on this device. Failed or cancelled purchases do not add coins. A completed transaction is credited once.</p>
+<h3>3.3 Bubbles tab (scales, calibration, Precision Lock)</h3>
+<p class="path">Path: Bubbles → create/select scale → calibration photo → size rows → optional Precision Lock spend.</p>
+<ul>
+<li>You create and select scale versions and observation context kept on device.</li>
+<li>Take Photo / Choose Photos: Bublet asks for Camera or Photo Library only when you tap those actions. Photos are attached as local reference images for calibration or evidence.</li>
+<li>You enter measured diameters, estimated bands, or mark unseen samples. Values stay in the local store.</li>
+<li>Precision Lock (15 coins): optional paid unlock for a scale. Bublet checks local coin balance, confirms spend, deducts coins on device, and marks that scale locked. If balance is short, Bublet offers Coin Store. No photo is uploaded to Bublet for this unlock.</li>
+<li>Likes, bookmarks, and comments on bubble-related items are stored locally and can be deleted from the comment sheet.</li>
+</ul>
 
-<h2>7. Export and sharing</h2>
-<p>Export runs only when you start it. The package can include structured fields and selected local photos. You choose the destination with the system share sheet. Bublet cannot recall copies you save elsewhere.</p>
+<h3>3.4 Trials tab (windows, evidence, dictation)</h3>
+<p class="path">Path: Trials → observation window → attach evidence → Dictate Note → save.</p>
+<ul>
+<li>You open or create observation windows and trial notes stored on device.</li>
+<li>Camera / Album actions attach optional evidence photos after permission prompts.</li>
+<li>Dictate Note: Bublet requests Microphone and Speech Recognition only when you tap dictation. Transcription is used to fill or append the note field. Speech is processed for that dictation session; Bublet does not keep a separate cloud audio archive.</li>
+<li>You can clear typed/dictated example text with Clear Field Note where provided.</li>
+<li>Saving updates the local archive used later in Settings search and Export Archive.</li>
+</ul>
 
-<h2>8. Support pages</h2>
-<p>Opening Privacy Policy, Terms of Service, or Support loads those public pages. Those pages do not receive your observation notes unless you type them into a support channel yourself.</p>
+<h3>3.5 Bursts tab (timer, frame, Insight Pack)</h3>
+<p class="path">Path: Bursts → field timer → mark pop / left view → capture frame → optional Insight Pack.</p>
+<ul>
+<li>Field timer runs on device to time confirmed pops versus left-view exits. Timer values are session/local notebook data.</li>
+<li>Frame capture: Take Photo or Choose Photos after permission; preview stays local (including optional saved frame path).</li>
+<li>Insight Pack (20 coins): optional paid deep read. Bublet confirms spend from local coins, unlocks the local insight note based on your confirmed pops versus left-view exits, and does not require a Bublet network upload of your timing log.</li>
+<li>Timer and frame capture remain available without Insight Pack.</li>
+</ul>
 
-<h2>9. Children</h2>
+<h3>3.6 Settings tab (archive, permissions, store, export, account actions)</h3>
+<p class="path">Path: Settings → archive search → Permissions → Coin Store / Export / legal / Log Out / Clear Local Data.</p>
+<ul>
+<li>Archived Windows lists local past windows. Search Past Windows filters that list on device.</li>
+<li>Permissions card shows Camera, Photo Library, and Microphone status text and can Continue / Open Settings. Bublet does not send permission status to a Bublet server.</li>
+<li>Toggles for haptic feedback, auto-save drafts, and millimeter grid write local preferences.</li>
+<li>Coin Store opens the consumable pack list (see Purchases).</li>
+<li>Export Archive builds a local package (structured JSON and selected local photos you include) and presents the system share sheet. You choose the destination. Bublet cannot recall copies after you share them.</li>
+<li>Privacy Policy / Terms of Service / Support open the static Bublet1 legal URLs in WKWebView.</li>
+<li>Log Out: returns to guide screens; local records remain unless you also clear data.</li>
+<li>Clear Local Data: after confirmation, removes local notebook content and returns to the guide. Exported copies elsewhere are not deleted.</li>
+</ul>
+
+<h3>3.7 Coin Store and purchase path</h3>
+<p class="path">Path: header coins or Settings → Coin Store → choose pack → Apple purchase sheet → credit coins locally.</p>
+<ul>
+<li>Packs are consumable in-app purchases via Apple StoreKit (for example Seed/Drop/Spark/Breeze/Garden/Prism/Terrace/Canopy style packs).</li>
+<li>Apple processes payment. Bublet receives transaction results to increase the on-device coin balance and records transaction identifiers so the same purchase is not credited twice.</li>
+<li>Failed or cancelled purchases do not add coins. Bublet does not store your full card number.</li>
+</ul>
+
+<h3>3.8 Inbox / support draft path</h3>
+<p class="path">Path: header bell → Inbox / support draft → optional photo → open Support page or email.</p>
+<ul>
+<li>Support drafts and attached photos stay on device unless you send them yourself through mail or another channel you choose.</li>
+<li>Opening Support loads <a href="https://bublet1.github.io/bublet-legal/support.html">https://bublet1.github.io/bublet-legal/support.html</a> in the in-app web view.</li>
+</ul>
+
+<h2>4. Permissions Bublet may request</h2>
+<ul>
+<li><strong>Camera</strong> — when you tap Take Photo / Attach Photo / capture burst frame.</li>
+<li><strong>Photo Library</strong> — when you tap Choose Photos / Album for calibration, trial evidence, or burst frames; Add usage may apply when Bublet keeps a local copy you attach.</li>
+<li><strong>Microphone</strong> — when you tap Dictate Note / Dictate Feedback.</li>
+<li><strong>Speech Recognition</strong> — together with dictation to turn speech into text for the note field.</li>
+<li><strong>Notifications</strong> — optional one-time prompt after the guide; not required for core notebook use.</li>
+</ul>
+<p>If you decline, you can still type notes and use features that do not need that sensor. Bublet does not scan the photo library in the background.</p>
+
+<h2>5. Network use</h2>
+<ul>
+<li>Loading Privacy Policy, Terms of Use, or Support fetches the public HTML pages hosted at bublet1.github.io.</li>
+<li>StoreKit talks to Apple for product loading and purchases.</li>
+<li>Bublet does not operate its own observation sync API for scales, windows, comments, photos, or dictation text.</li>
+</ul>
+
+<h2>6. Children</h2>
 <p>Bublet is a personal observation notebook. It is not directed at collecting personal information from children through an online service.</p>
 
-<h2>10. Changes</h2>
-<p>If this policy changes, the updated text will appear on this page with a new date.</p>
+<h2>7. Retention and deletion</h2>
+<ul>
+<li>Local records remain until you delete items, use Clear Local Data, uninstall, or the OS removes the sandbox.</li>
+<li>Export creates copies you control outside the app.</li>
+<li>Purchase history visibility also follows Apple’s account tools.</li>
+</ul>
 
-<h2>11. Contact</h2>
-<p>Questions about this policy can be sent to <a href="mailto:support@bublet.app">support@bublet.app</a>. The Support page is <a href="https://xiaofana2024-eng.github.io/bublet-legal/support.html">https://xiaofana2024-eng.github.io/bublet-legal/support.html</a>.</p>
+<h2>8. Changes</h2>
+<p>If this policy changes, the updated text appears on this page with a new date. The in-app link remains <a href="https://bublet1.github.io/bublet-legal/privacy.html">https://bublet1.github.io/bublet-legal/privacy.html</a>.</p>
+
+<h2>9. Contact</h2>
+<p>Questions: <a href="mailto:support@bublet.app">support@bublet.app</a>.</p>
+<p>Support page: <a href="https://bublet1.github.io/bublet-legal/support.html">https://bublet1.github.io/bublet-legal/support.html</a>.</p>
+<p>Terms of Use: <a href="https://bublet1.github.io/bublet-legal/terms.html">https://bublet1.github.io/bublet-legal/terms.html</a>.</p>
 </body>
 </html>
